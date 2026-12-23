@@ -1,0 +1,6 @@
+{
+  "name": "ইসলামিক জীবনসঙ্গী",
+  "description": "নামাজ, কুরআন, দোয়া ও আমলের ইসলামিক জীবনসঙ্গী অ্যাপ — Dark Glassmorphism Islamic Lifestyle Companion",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

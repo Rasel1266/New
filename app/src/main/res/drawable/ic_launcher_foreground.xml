@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Glow / Halo -->
+    <path
+        android:fillColor="#1510B981"
+        android:pathData="M54,54m-33,0a33,33 0,1 1,66 0a33,33 0,1 1,-66 0" />
+
+    <!-- Islamic Crescent Moon -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M64,24 C57,22 47,27 45,35 C43,43 49,52 58,53 C53,52 48,47 48,40 C48,32 55,26 64,24 Z" />
+
+    <!-- Radiant 8-Pointed Star (Rub-el-Hizb) -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M65,22 L67,18 L71,18 L68,22 L71,25 L67,25 L65,29 L63,25 L59,25 L62,22 L59,18 L63,18 Z" />
+
+    <!-- Rehal (Quran Stand Base) -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M34,72 L54,84 L74,72 L70,68 L54,78 L38,68 Z" />
+    <path
+        android:fillColor="#065F46"
+        android:pathData="M42,75 L54,82 L66,75 L63,72 L54,78 L45,72 Z" />
+
+    <!-- Open Quran: Cover Backing -->
+    <path
+        android:fillColor="#064E3B"
+        android:pathData="M54,42 C44,39 32,42 24,47 L24,74 C32,69 44,66 54,69 C64,66 76,69 84,74 L84,47 C76,42 64,39 54,42 Z" />
+
+    <!-- Open Quran: Left Page (Warm White with Gold Edge) -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,43 C45,41 34,43 26,48 L26,72 C34,67 45,65 54,67 Z" />
+    
+    <!-- Open Quran: Right Page (Warm White with Gold Edge) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,43 C63,41 74,43 82,48 L82,72 C74,67 63,65 54,67 Z" />
+
+    <!-- Left Page Subtle Lines (Simulating Arabic Ayahs) -->
+    <path
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M31,52 C37,50 44,50 50,51 M31,57 C37,55 44,55 50,56 M31,62 C37,60 44,60 50,61 M33,67 C38,66 43,66 48,66" />
+
+    <!-- Right Page Subtle Lines (Simulating Arabic Ayahs) -->
+    <path
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M58,51 C64,50 71,50 77,52 M58,56 C64,55 71,55 77,57 M58,61 C64,60 71,60 77,62 M60,66 C65,66 70,66 75,67" />
+
+    <!-- Gold Center Spine & Hanging Bookmark Ribbon -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M53,42 L55,42 L55,78 L54,75 L53,78 Z" />
+
+    <!-- Gold Page Borders -->
+    <path
+        android:strokeColor="#FCD34D"
+        android:strokeWidth="0.8"
+        android:pathData="M26,48 C34,43 45,41 54,43 C63,41 74,43 82,48" />
+
+    <!-- Central Decorative Emerald Jewel on spine -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,41m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+</vector>
